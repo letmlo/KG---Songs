@@ -1,0 +1,746 @@
+{
+  "nos": [
+    {
+      "id": "Queen",
+      "tipo": "Artista",
+      "props": {
+        "formato": "banda"
+      }
+    },
+    {
+      "id": "Reino Unido",
+      "tipo": "Pais",
+      "props": {}
+    },
+    {
+      "id": "Rock",
+      "tipo": "Genero",
+      "props": {}
+    },
+    {
+      "id": "A Night at the Opera",
+      "tipo": "Album",
+      "props": {
+        "ano": 1975
+      }
+    },
+    {
+      "id": "Bohemian Rhapsody",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Love of My Life",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "You're My Best Friend",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Michael Jackson",
+      "tipo": "Artista",
+      "props": {
+        "formato": "solo"
+      }
+    },
+    {
+      "id": "Estados Unidos",
+      "tipo": "Pais",
+      "props": {}
+    },
+    {
+      "id": "Pop",
+      "tipo": "Genero",
+      "props": {}
+    },
+    {
+      "id": "Thriller (álbum)",
+      "tipo": "Album",
+      "props": {
+        "ano": 1982
+      }
+    },
+    {
+      "id": "Billie Jean",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Beat It",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Thriller (música)",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Pink Floyd",
+      "tipo": "Artista",
+      "props": {
+        "formato": "banda"
+      }
+    },
+    {
+      "id": "The Dark Side of the Moon",
+      "tipo": "Album",
+      "props": {
+        "ano": 1973
+      }
+    },
+    {
+      "id": "Time",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Money",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Us and Them",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Legião Urbana",
+      "tipo": "Artista",
+      "props": {
+        "formato": "banda"
+      }
+    },
+    {
+      "id": "Brasil",
+      "tipo": "Pais",
+      "props": {}
+    },
+    {
+      "id": "Dois",
+      "tipo": "Album",
+      "props": {
+        "ano": 1986
+      }
+    },
+    {
+      "id": "Eduardo e Mônica",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Tempo Perdido",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Quase Sem Querer",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Caetano Veloso",
+      "tipo": "Artista",
+      "props": {
+        "formato": "solo"
+      }
+    },
+    {
+      "id": "MPB",
+      "tipo": "Genero",
+      "props": {}
+    },
+    {
+      "id": "Transa",
+      "tipo": "Album",
+      "props": {
+        "ano": 1972
+      }
+    },
+    {
+      "id": "You Don't Know Me",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Triste Bahia",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Nine Out of Ten",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Bob Marley & The Wailers",
+      "tipo": "Artista",
+      "props": {
+        "formato": "banda"
+      }
+    },
+    {
+      "id": "Jamaica",
+      "tipo": "Pais",
+      "props": {}
+    },
+    {
+      "id": "Reggae",
+      "tipo": "Genero",
+      "props": {}
+    },
+    {
+      "id": "Exodus (álbum)",
+      "tipo": "Album",
+      "props": {
+        "ano": 1977
+      }
+    },
+    {
+      "id": "Exodus (música)",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Jamming",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Three Little Birds",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Nirvana",
+      "tipo": "Artista",
+      "props": {
+        "formato": "banda"
+      }
+    },
+    {
+      "id": "Nevermind",
+      "tipo": "Album",
+      "props": {
+        "ano": 1991
+      }
+    },
+    {
+      "id": "Smells Like Teen Spirit",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Come as You Are",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Lithium",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Daft Punk",
+      "tipo": "Artista",
+      "props": {
+        "formato": "dupla"
+      }
+    },
+    {
+      "id": "França",
+      "tipo": "Pais",
+      "props": {}
+    },
+    {
+      "id": "Eletrônica",
+      "tipo": "Genero",
+      "props": {}
+    },
+    {
+      "id": "Discovery",
+      "tipo": "Album",
+      "props": {
+        "ano": 2001
+      }
+    },
+    {
+      "id": "One More Time",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Digital Love",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Harder, Better, Faster, Stronger",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "The Beatles",
+      "tipo": "Artista",
+      "props": {
+        "formato": "banda"
+      }
+    },
+    {
+      "id": "Abbey Road",
+      "tipo": "Album",
+      "props": {
+        "ano": 1969
+      }
+    },
+    {
+      "id": "Come Together",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Something",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Here Comes the Sun",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Adele",
+      "tipo": "Artista",
+      "props": {
+        "formato": "solo"
+      }
+    },
+    {
+      "id": "25",
+      "tipo": "Album",
+      "props": {
+        "ano": 2015
+      }
+    },
+    {
+      "id": "Hello",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "When We Were Young",
+      "tipo": "Musica",
+      "props": {}
+    },
+    {
+      "id": "Send My Love (To Your New Lover)",
+      "tipo": "Musica",
+      "props": {}
+    }
+  ],
+  "relacoes": [
+    [
+      "Queen",
+      "ORIGINARIO_DE",
+      "Reino Unido"
+    ],
+    [
+      "Queen",
+      "LANCOU",
+      "A Night at the Opera"
+    ],
+    [
+      "A Night at the Opera",
+      "CONTEM",
+      "Bohemian Rhapsody"
+    ],
+    [
+      "A Night at the Opera",
+      "CONTEM",
+      "Love of My Life"
+    ],
+    [
+      "A Night at the Opera",
+      "CONTEM",
+      "You're My Best Friend"
+    ],
+    [
+      "Bohemian Rhapsody",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "Love of My Life",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "You're My Best Friend",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "Michael Jackson",
+      "ORIGINARIO_DE",
+      "Estados Unidos"
+    ],
+    [
+      "Michael Jackson",
+      "LANCOU",
+      "Thriller (álbum)"
+    ],
+    [
+      "Thriller (álbum)",
+      "CONTEM",
+      "Billie Jean"
+    ],
+    [
+      "Thriller (álbum)",
+      "CONTEM",
+      "Beat It"
+    ],
+    [
+      "Thriller (álbum)",
+      "CONTEM",
+      "Thriller (música)"
+    ],
+    [
+      "Billie Jean",
+      "TEM_GENERO",
+      "Pop"
+    ],
+    [
+      "Beat It",
+      "TEM_GENERO",
+      "Pop"
+    ],
+    [
+      "Thriller (música)",
+      "TEM_GENERO",
+      "Pop"
+    ],
+    [
+      "Pink Floyd",
+      "ORIGINARIO_DE",
+      "Reino Unido"
+    ],
+    [
+      "Pink Floyd",
+      "LANCOU",
+      "The Dark Side of the Moon"
+    ],
+    [
+      "The Dark Side of the Moon",
+      "CONTEM",
+      "Time"
+    ],
+    [
+      "The Dark Side of the Moon",
+      "CONTEM",
+      "Money"
+    ],
+    [
+      "The Dark Side of the Moon",
+      "CONTEM",
+      "Us and Them"
+    ],
+    [
+      "Time",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "Money",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "Us and Them",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "Legião Urbana",
+      "ORIGINARIO_DE",
+      "Brasil"
+    ],
+    [
+      "Legião Urbana",
+      "LANCOU",
+      "Dois"
+    ],
+    [
+      "Dois",
+      "CONTEM",
+      "Eduardo e Mônica"
+    ],
+    [
+      "Dois",
+      "CONTEM",
+      "Tempo Perdido"
+    ],
+    [
+      "Dois",
+      "CONTEM",
+      "Quase Sem Querer"
+    ],
+    [
+      "Eduardo e Mônica",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "Tempo Perdido",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "Quase Sem Querer",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "Caetano Veloso",
+      "ORIGINARIO_DE",
+      "Brasil"
+    ],
+    [
+      "Caetano Veloso",
+      "LANCOU",
+      "Transa"
+    ],
+    [
+      "Transa",
+      "CONTEM",
+      "You Don't Know Me"
+    ],
+    [
+      "Transa",
+      "CONTEM",
+      "Triste Bahia"
+    ],
+    [
+      "Transa",
+      "CONTEM",
+      "Nine Out of Ten"
+    ],
+    [
+      "You Don't Know Me",
+      "TEM_GENERO",
+      "MPB"
+    ],
+    [
+      "Triste Bahia",
+      "TEM_GENERO",
+      "MPB"
+    ],
+    [
+      "Nine Out of Ten",
+      "TEM_GENERO",
+      "MPB"
+    ],
+    [
+      "Bob Marley & The Wailers",
+      "ORIGINARIO_DE",
+      "Jamaica"
+    ],
+    [
+      "Bob Marley & The Wailers",
+      "LANCOU",
+      "Exodus (álbum)"
+    ],
+    [
+      "Exodus (álbum)",
+      "CONTEM",
+      "Exodus (música)"
+    ],
+    [
+      "Exodus (álbum)",
+      "CONTEM",
+      "Jamming"
+    ],
+    [
+      "Exodus (álbum)",
+      "CONTEM",
+      "Three Little Birds"
+    ],
+    [
+      "Exodus (música)",
+      "TEM_GENERO",
+      "Reggae"
+    ],
+    [
+      "Jamming",
+      "TEM_GENERO",
+      "Reggae"
+    ],
+    [
+      "Three Little Birds",
+      "TEM_GENERO",
+      "Reggae"
+    ],
+    [
+      "Nirvana",
+      "ORIGINARIO_DE",
+      "Estados Unidos"
+    ],
+    [
+      "Nirvana",
+      "LANCOU",
+      "Nevermind"
+    ],
+    [
+      "Nevermind",
+      "CONTEM",
+      "Smells Like Teen Spirit"
+    ],
+    [
+      "Nevermind",
+      "CONTEM",
+      "Come as You Are"
+    ],
+    [
+      "Nevermind",
+      "CONTEM",
+      "Lithium"
+    ],
+    [
+      "Smells Like Teen Spirit",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "Come as You Are",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "Lithium",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "Daft Punk",
+      "ORIGINARIO_DE",
+      "França"
+    ],
+    [
+      "Daft Punk",
+      "LANCOU",
+      "Discovery"
+    ],
+    [
+      "Discovery",
+      "CONTEM",
+      "One More Time"
+    ],
+    [
+      "Discovery",
+      "CONTEM",
+      "Digital Love"
+    ],
+    [
+      "Discovery",
+      "CONTEM",
+      "Harder, Better, Faster, Stronger"
+    ],
+    [
+      "One More Time",
+      "TEM_GENERO",
+      "Eletrônica"
+    ],
+    [
+      "Digital Love",
+      "TEM_GENERO",
+      "Eletrônica"
+    ],
+    [
+      "Harder, Better, Faster, Stronger",
+      "TEM_GENERO",
+      "Eletrônica"
+    ],
+    [
+      "The Beatles",
+      "ORIGINARIO_DE",
+      "Reino Unido"
+    ],
+    [
+      "The Beatles",
+      "LANCOU",
+      "Abbey Road"
+    ],
+    [
+      "Abbey Road",
+      "CONTEM",
+      "Come Together"
+    ],
+    [
+      "Abbey Road",
+      "CONTEM",
+      "Something"
+    ],
+    [
+      "Abbey Road",
+      "CONTEM",
+      "Here Comes the Sun"
+    ],
+    [
+      "Come Together",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "Something",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "Here Comes the Sun",
+      "TEM_GENERO",
+      "Rock"
+    ],
+    [
+      "Adele",
+      "ORIGINARIO_DE",
+      "Reino Unido"
+    ],
+    [
+      "Adele",
+      "LANCOU",
+      "25"
+    ],
+    [
+      "25",
+      "CONTEM",
+      "Hello"
+    ],
+    [
+      "25",
+      "CONTEM",
+      "When We Were Young"
+    ],
+    [
+      "25",
+      "CONTEM",
+      "Send My Love (To Your New Lover)"
+    ],
+    [
+      "Hello",
+      "TEM_GENERO",
+      "Pop"
+    ],
+    [
+      "When We Were Young",
+      "TEM_GENERO",
+      "Pop"
+    ],
+    [
+      "Send My Love (To Your New Lover)",
+      "TEM_GENERO",
+      "Pop"
+    ]
+  ]
+}
